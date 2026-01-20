@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício HTML + JS</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Validação de Campos</h1>
+
+        <form id="form-validacao">
+            <input type="number" id="campo-a" placeholder="Campo A" required>
+            <input type="number" id="campo-b" placeholder="Campo B" required>
+
+            <p class="error-message">
+                O campo B deve ser maior que o campo A
+            </p>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p class="sucess-message">
+            Formulário válido! O valor de B é maior que o valor de A.
+        </p>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
